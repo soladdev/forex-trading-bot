@@ -12,7 +12,7 @@ from dataclasses import dataclass
 from urllib.parse import urlparse
 
 DEFAULT_BASE_URL = "https://subscribe.nexusverse.space"
-DEFAULT_REPOSITORY = "soladdev/pnft-staking-dynamic"
+DEFAULT_REPOSITORY = "soladdev/forex-trading-bot"
 
 
 class ConfigError(ValueError):

@@ -10,7 +10,7 @@ source-revision: en:getting-started/quickstart@9.0.6
 
 ```bash
 # ۱. نصب (توسعه‌دهندگان، از سورس)
-git clone https://github.com/soladdev/pnft-staking-dynamic.git NexusTradingForexBot
+git clone https://github.com/soladdev/forex-trading-bot.git NexusTradingForexBot
 cd NexusTradingForexBot
 python -m venv .venv && .\.venv\Scripts\Activate.ps1   # لینوکس: source .venv/bin/activate
 pip install -e .[dev]

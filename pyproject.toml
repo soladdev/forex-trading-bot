@@ -38,8 +38,8 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/soladdev/pnft-staking-dynamic"
-Issues = "https://github.com/soladdev/pnft-staking-dynamic/issues"
+Repository = "https://github.com/soladdev/forex-trading-bot"
+Issues = "https://github.com/soladdev/forex-trading-bot/issues"
 
 [project.optional-dependencies]
 dev = [

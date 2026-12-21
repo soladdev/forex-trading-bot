@@ -8,10 +8,10 @@ created with `--latest=false`.
 
 ## 1. Where do I add files (candidate draft release)?
 
-Create a **draft GitHub release** on `soladdev/pnft-staking-dynamic` with the
+Create a **draft GitHub release** on `soladdev/forex-trading-bot` with the
 exact tag `model-candidate-<version>` (e.g. `model-candidate-1.2.3`):
 
-> https://github.com/soladdev/pnft-staking-dynamic/releases/new
+> https://github.com/soladdev/forex-trading-bot/releases/new
 >  - "Choose a tag": type `model-candidate-1.2.3` + "Create new tag"
 >  - Target branch: `main`
 >  - Title: anything (e.g. `Official model candidate 1.2.3`)

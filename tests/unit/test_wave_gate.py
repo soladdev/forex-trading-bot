@@ -23,7 +23,7 @@ from nexus_scalp.wave_gate import (
     wave_status,
 )
 
-REPO = "soladdev/pnft-staking-dynamic"
+REPO = "soladdev/forex-trading-bot"
 
 
 def _client(responses: dict[str, object]) -> GitHubClient:
@@ -77,15 +77,15 @@ def _check_run(name, conclusion="SUCCESS", status="COMPLETED"):
 
 def _common(responses: dict, prs=None):
     responses.setdefault(
-        "soladdev/pnft-staking-dynamic/branches/main/protection",
+        "soladdev/forex-trading-bot/branches/main/protection",
         _protection("Code Quality & Tests", "Py Tests (windows-latest)"),
     )
     responses.setdefault(
-        "soladdev/pnft-staking-dynamic/branches/main",
+        "soladdev/forex-trading-bot/branches/main",
         {"commit": {"sha": "mainsha"}},
     )
     responses.setdefault(
-        "soladdev/pnft-staking-dynamic/commits/headsha/check-runs",
+        "soladdev/forex-trading-bot/commits/headsha/check-runs",
         {"check_runs": []},
     )
     return responses
@@ -97,8 +97,8 @@ def _script_pr(number, responses=None, *, checks=(), **pr_kw):
     head = payload["head"]["sha"]
     out = dict(responses or {})
     _common(out)
-    out[f"soladdev/pnft-staking-dynamic/pulls/{number}"] = payload
-    out[f"soladdev/pnft-staking-dynamic/commits/{head}/check-runs"] = {"check_runs": list(checks)}
+    out[f"soladdev/forex-trading-bot/pulls/{number}"] = payload
+    out[f"soladdev/forex-trading-bot/commits/{head}/check-runs"] = {"check_runs": list(checks)}
     return out
 
 
@@ -246,7 +246,7 @@ def test_no_drift_when_base_matches():
 
 def test_drift_ahead_count():
     res = _script_pr(1)
-    res["soladdev/pnft-staking-dynamic/compare/basesha...main"] = {"ahead_by": 3}
+    res["soladdev/forex-trading-bot/compare/basesha...main"] = {"ahead_by": 3}
     report = drift_report(_client(res), repo=REPO, lane={"name": "a", "pr": 1})
     assert report.ahead_of_base == 3
 

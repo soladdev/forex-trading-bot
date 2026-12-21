@@ -32,7 +32,7 @@
 #     no interactive prompt on any code path.
 #
 # Usage:
-#   iex (irm https://raw.githubusercontent.com/soladdev/pnft-staking-dynamic/main/installer/install-release.ps1)
+#   iex (irm https://raw.githubusercontent.com/soladdev/forex-trading-bot/main/installer/install-release.ps1)
 #   .\install-release.ps1                 # latest stable release
 #   .\install-release.ps1 -Version 9.1.0  # pin (builds asset URLs directly,
 #                                         # never calls the GitHub API)
@@ -117,9 +117,9 @@ try {
 # =============================================================================
 # Configuration (single source of truth)
 # =============================================================================
-$Script:RepoSlug = "soladdev/pnft-staking-dynamic"
-$Script:ApiBase = "https://api.github.com/repos/soladdev/pnft-staking-dynamic/releases"
-$Script:DownloadBase = "https://github.com/soladdev/pnft-staking-dynamic/releases/download"
+$Script:RepoSlug = "soladdev/forex-trading-bot"
+$Script:ApiBase = "https://api.github.com/repos/soladdev/forex-trading-bot/releases"
+$Script:DownloadBase = "https://github.com/soladdev/forex-trading-bot/releases/download"
 $Script:InstallerVersion = "1.0.0"
 $Script:ProtocolVersionValue = 1
 

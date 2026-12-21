@@ -666,7 +666,7 @@ class TestReleaseResolution:
     def test_latest_release_endpoint(self):
         src = _src()
         assert "/releases/latest" in src
-        assert "api.github.com/repos/soladdev/pnft-staking-dynamic/releases" in src
+        assert "api.github.com/repos/soladdev/forex-trading-bot/releases" in src
 
     def test_rate_limit_is_distinguished_and_actionable(self):
         """Unauthenticated callers get 60/hour. The failure must be exit 5

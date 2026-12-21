@@ -42,7 +42,7 @@ source-revision: en:start@2026-09-02
 ## شغّله في 60 ثانية
 
 ```bash
-git clone https://github.com/soladdev/pnft-staking-dynamic.git NexusTradingForexBot
+git clone https://github.com/soladdev/forex-trading-bot.git NexusTradingForexBot
 cd NexusTradingForexBot
 python -m venv .venv && source .venv/bin/activate   # ويندوز: .\.venv\Scripts\Activate.ps1
 pip install -e .[dev]
@@ -50,4 +50,4 @@ nexus doctor          # تشخيص للقراءة فقط
 nexus start           # وضع PAPER (الافتراضي الآمن) → http://127.0.0.1:8080
 ```
 
-يمكن للمستخدمين النهائيين تنزيل إصدار ويندوز المعبأ (دون بايثون) من GitHub Releases أو استخدام مثبّت PowerShell. التعليمات الكاملة: [التثبيت](https://github.com/soladdev/pnft-staking-dynamic/blob/main/docs/getting-started/installation.md).
+يمكن للمستخدمين النهائيين تنزيل إصدار ويندوز المعبأ (دون بايثون) من GitHub Releases أو استخدام مثبّت PowerShell. التعليمات الكاملة: [التثبيت](https://github.com/soladdev/forex-trading-bot/blob/main/docs/getting-started/installation.md).

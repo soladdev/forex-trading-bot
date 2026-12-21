@@ -47,7 +47,7 @@ from nexus_scalp.pr_evidence.models import (
     SourceLocation,
 )
 
-_REPO = "soladdev/pnft-staking-dynamic"
+_REPO = "soladdev/forex-trading-bot"
 _SHA = "a" * 40
 _RUN_ID = 36329611919
 _ARTIFACT_ID = 10935695612

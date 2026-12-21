@@ -252,7 +252,7 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--platform", required=True, choices=("linux", "windows", "macos"))
     ap.add_argument(
-        "--repository", default=os.environ.get("GITHUB_REPOSITORY", "soladdev/pnft-staking-dynamic")
+        "--repository", default=os.environ.get("GITHUB_REPOSITORY", "soladdev/forex-trading-bot")
     )
     ap.add_argument("--labels", required=True, help="comma-separated self-hosted label set")
     ap.add_argument(

@@ -25,7 +25,7 @@ def test_publication_cli_rejects_invalid_request_and_dispatches_valid():
         "--candidate",
         "model-candidate-1.2.3",
         "--repo",
-        "soladdev/pnft-staking-dynamic",
+        "soladdev/forex-trading-bot",
         "--ref",
     ]
     bad = subprocess.run(
@@ -51,15 +51,15 @@ def publisher():
 @pytest.mark.parametrize(
     "version,tag,ref,repo",
     [
-        ("1.2.3", "model-candidate-1.2.3", "refs/heads/other", "soladdev/pnft-staking-dynamic"),
-        ("v1.2.3", "model-candidate-v1.2.3", "refs/heads/main", "soladdev/pnft-staking-dynamic"),
+        ("1.2.3", "model-candidate-1.2.3", "refs/heads/other", "soladdev/forex-trading-bot"),
+        ("v1.2.3", "model-candidate-v1.2.3", "refs/heads/main", "soladdev/forex-trading-bot"),
         (
             "1.2.3;echo bad",
             "model-candidate-1.2.3",
             "refs/heads/main",
-            "soladdev/pnft-staking-dynamic",
+            "soladdev/forex-trading-bot",
         ),
-        ("1.2.3", "model-candidate-1.2.4", "refs/heads/main", "soladdev/pnft-staking-dynamic"),
+        ("1.2.3", "model-candidate-1.2.4", "refs/heads/main", "soladdev/forex-trading-bot"),
         ("1.2.3", "model-candidate-1.2.3", "refs/heads/main", "attacker/fork"),
     ],
 )
@@ -71,7 +71,7 @@ def test_request_rejects_noncanonical_inputs(version, tag, ref, repo):
 def test_request_accepts_model_namespace_only():
     assert (
         publisher().validate_request(
-            "1.2.3", "model-candidate-1.2.3", "refs/heads/main", "soladdev/pnft-staking-dynamic"
+            "1.2.3", "model-candidate-1.2.3", "refs/heads/main", "soladdev/forex-trading-bot"
         )
         == "model-1.2.3"
     )
@@ -245,7 +245,7 @@ def test_manifest_preserves_provenance_and_binds_immutable_urls(tmp_path):
     for name, entry in manifest["files"].items():
         assert (
             entry["url"]
-            == f"https://github.com/soladdev/pnft-staking-dynamic/releases/download/model-1.2.3/{name}"
+            == f"https://github.com/soladdev/forex-trading-bot/releases/download/model-1.2.3/{name}"
         )
         assert len(entry["sha256"]) == 64 and entry["size"] == (source / name).stat().st_size
     assert "trainer-manifest.json" in manifest["evidence_files"]

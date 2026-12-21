@@ -422,7 +422,7 @@ class GitHubClient:
 
     @staticmethod
     def _parse_remote_url(url: str) -> str:
-        """``git@github.com:soladdev/pnft-staking-dynamic.git`` → ``soladdev/pnft-staking-dynamic``."""
+        """``git@github.com:soladdev/forex-trading-bot.git`` → ``soladdev/forex-trading-bot``."""
         if not url:
             return UNKNOWN
         cleaned = url.strip()

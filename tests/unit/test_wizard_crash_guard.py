@@ -130,7 +130,7 @@ def test_star_promo_copy_contract() -> None:
     assert "Y" in text
     assert "Verify" in text and "may take" in text
     assert "benchmark" in text and "edge" in text and "winrate" in text
-    assert "soladdev/pnft-staking-dynamic" in text
+    assert "soladdev/forex-trading-bot" in text
 
 
 class _FakeSvc:
@@ -144,12 +144,12 @@ class _FakeSvc:
     def await_verification(self, timeout=None, stop=None, on_tick=None) -> LinkStatus:
         self.await_calls += 1
         state = self.verdicts.pop(0) if self.verdicts else VerificationState.NOT_STARRED
-        return LinkStatus(state=state, repository="soladdev/pnft-staking-dynamic")
+        return LinkStatus(state=state, repository="soladdev/forex-trading-bot")
 
     def reverify(self) -> LinkStatus:
         self.reverifies += 1
         state = self.verdicts.pop(0) if self.verdicts else VerificationState.NOT_STARRED
-        return LinkStatus(state=state, repository="soladdev/pnft-staking-dynamic")
+        return LinkStatus(state=state, repository="soladdev/forex-trading-bot")
 
 
 def _answer(monkeypatch: pytest.MonkeyPatch, answer: str) -> None:

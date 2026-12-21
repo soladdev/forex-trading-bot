@@ -144,7 +144,7 @@ def _cli(args: list[str]) -> subprocess.CompletedProcess[str]:
 
 
 def test_cli_refuses_short_sha() -> None:
-    r = _cli(["--repo", "soladdev/pnft-staking-dynamic", "--sha", "65cd4b0"])
+    r = _cli(["--repo", "soladdev/forex-trading-bot", "--sha", "65cd4b0"])
     assert r.returncode == 1
     assert "40-hex" in r.stdout + r.stderr
 
@@ -154,7 +154,7 @@ def test_cli_refuses_when_api_unreachable() -> None:
     r = _cli(
         [
             "--repo",
-            "soladdev/pnft-staking-dynamic",
+            "soladdev/forex-trading-bot",
             "--sha",
             "a" * 40,
             "--token",

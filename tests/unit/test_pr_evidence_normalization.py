@@ -19,7 +19,7 @@ from nexus_scalp.pr_evidence.collectors import (
 from nexus_scalp.pr_evidence.github_client import FakeTransport, GitHubClient
 from nexus_scalp.pr_evidence.models import UNKNOWN, CheckAnnotation, CheckResult, SourceLocation
 
-_REPO = "soladdev/pnft-staking-dynamic"
+_REPO = "soladdev/forex-trading-bot"
 _SHA = "a" * 40
 
 

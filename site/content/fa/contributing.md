@@ -11,7 +11,7 @@ source-revision: en:contributing@2026-09-02
 ## راه‌اندازی
 
 ```bash
-git clone https://github.com/soladdev/pnft-staking-dynamic.git NexusTradingForexBot
+git clone https://github.com/soladdev/forex-trading-bot.git NexusTradingForexBot
 cd NexusTradingForexBot
 python -m venv .venv && .\.venv\Scripts\Activate.ps1
 pip install -e .[dev]
@@ -20,7 +20,7 @@ pytest tests/unit -q
 
 ## نظم تغییر
 
-- **اول حافظه مهندسی را بخوانید**: [`agents/skill.md`](https://github.com/soladdev/pnft-staking-dynamic/blob/main/agents/skill.md) (نقشه معماری)، [`agents/runtime_invariants.md`](https://github.com/soladdev/pnft-staking-dynamic/blob/main/agents/runtime_invariants.md)، [`agents/bugs.md`](https://github.com/soladdev/pnft-staking-dynamic/blob/main/agents/bugs.md).
+- **اول حافظه مهندسی را بخوانید**: [`agents/skill.md`](https://github.com/soladdev/forex-trading-bot/blob/main/agents/skill.md) (نقشه معماری)، [`agents/runtime_invariants.md`](https://github.com/soladdev/forex-trading-bot/blob/main/agents/runtime_invariants.md)، [`agents/bugs.md`](https://github.com/soladdev/forex-trading-bot/blob/main/agents/bugs.md).
 - **قبل از کدنویسی ادعا کنید** — یک ردیف به `agents/taskboard.md` اضافه کنید.
 - **استفاده مجدد > گسترش > بازآرایی > ایجاد**؛ فایل‌های مسیر داغ قرارداد-قفل‌اند.
 - **کامیت‌ها**: `<Name>: <summary>` با بدنه ساختاریافته؛ هر کامیت یک گام منسجم.

@@ -235,11 +235,11 @@ export function PlatformVerificationPanel({ onVerifiedChange }: PlatformVerifica
         )}{" "}
         <a
           className="inline-mono"
-          href={platform?.repository ?? "https://github.com/soladdev/pnft-staking-dynamic"}
+          href={platform?.repository ?? "https://github.com/soladdev/forex-trading-bot"}
           target="_blank"
           rel="noopener noreferrer"
         >
-          {platform?.repository ?? "soladdev/pnft-staking-dynamic"}
+          {platform?.repository ?? "soladdev/forex-trading-bot"}
         </a>
         {" — "}
         {t(
@@ -305,7 +305,7 @@ export function PlatformVerificationPanel({ onVerifiedChange }: PlatformVerifica
               <>
                 <a
                   className="btn"
-                  href="https://github.com/soladdev/pnft-staking-dynamic"
+                  href="https://github.com/soladdev/forex-trading-bot"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
